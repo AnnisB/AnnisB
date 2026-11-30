@@ -1,14 +1,14 @@
 <h1 align="center">Annis Boumahdi</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2196B5&center=true&vCenter=true&width=700&height=28&lines=Machine+Learning+%26+Deep+Learning;Applied+Mathematics+%26+Data+Science;Biomedical+AI+%26+Computational+Biology;Explainable+%26+Trustworthy+AI" alt="Research interests"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2196B5&center=true&vCenter=true&width=800&height=30&lines=Machine+Learning+%26+Deep+Learning;Applied+Mathematics+%26+Data+Science;Biomedical+AI+%26+Computational+Biology;Explainable+%26+Trustworthy+AI" alt="Research interests"/>
   <br>
-  <strong>École Polytechnique · École des Ponts</strong>
+  <strong>École Polytechnique - École des Ponts</strong>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/annis-boumahdi-21b763289/">LinkedIn</a> ·
-  <a href="./assets/CV_BOUMAHDI.pdf">CV</a> ·
+  <a href="https://www.linkedin.com/in/annis-boumahdi-21b763289/">LinkedIn</a> |
+  <a href="./assets/CV_BOUMAHDI.pdf">CV</a> |
   <a href="mailto:annis.boumahdi@polytechnique.edu">Email</a>
 </p>
 
@@ -18,23 +18,23 @@ Final-year engineering student at **École des Ponts** and
 MSc Data Science student at **École Polytechnique**, interested in 
 machine learning, applied mathematics and biomedical AI.
 
-Currently seeking a **4–6-month research internship starting April/May 2027.**
+Currently seeking a **4-6 month research internship starting April/May 2027.**
 
 ## Research Experience
 
-**🧬 CRCT · IRIT · CHU Toulouse** — Cancer Genomics & Computational Pathology
+**🧬 CRCT - IRIT - CHU Toulouse** | Cancer Genomics & Computational Pathology
 
 - Developed a calibrated CNS tumor classifier across **91 classes** using 2,801 DNA methylation profiles (~420,000 CpG sites/sample).
 - Achieved **97.07% accuracy in nested cross-validation** and **87.59% in external validation**, with reproducible UMAP landscapes and confidence-aware predictions.
 
-**🩺 Amplifon · CHU Toulouse · IRIT** — Clinical Machine Learning
+**🩺 Amplifon - CHU Toulouse - IRIT** | Clinical Machine Learning
 
 - Investigated hearing loss and speech-in-noise perception in **135,638 hearing-aid users** using CatBoost and SHAP.
 - Established age- and hearing-loss-adjusted reference ranges to characterize patient heterogeneity.
 
 ## Publications & Manuscripts
 
-- **Boiteux, C., Roger, P., Boumahdi, A., et al. (2026).**  
+- Boiteux, C., Roger, P., **Boumahdi, A.**, et al. (2026).  
   *When PTA and Speech-Perception-in-Noise Diverge: Reference Ranges and Discordance Profiles in 135,638 Hearing Aid Users.*  
   Submitted to **Ear and Hearing**.
 
@@ -43,9 +43,9 @@ Currently seeking a **4–6-month research internship starting April/May 2027.**
 
 ## Selected Projects
 
-- **[AI Educational Chatbot](https://github.com/AnnisB/hackathon-ponts)** — PDF-based Q&A and summarization · Theodo Hackathon.
-- **Molecular Dynamics** — Particle simulation and stochastic numerical methods in Julia.
-- **AUXY** — AI-powered pillbox · MathWorks collaboration · Regional Engineering Science Olympiad winner.
+- **[AI Educational Chatbot](https://github.com/AnnisB/hackathon-ponts)** - PDF-based Q&A and summarization (Theodo Hackathon).
+- **Molecular Dynamics** - Particle simulation and stochastic numerical methods in Julia.
+- **AUXY** - AI-powered pillbox, MathWorks collaboration, Regional Engineering Science Olympiad winner.
 
 ## Technical Stack
 
