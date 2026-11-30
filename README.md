@@ -1,10 +1,10 @@
 <h1 align="center">Annis Boumahdi</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2196B5&center=true&vCenter=true&width=700&lines=Machine+Learning+%26+Deep+Learning;Applied+Mathematics+%26+Data+Science;Biomedical+AI+%26+Computational+Biology;Explainable+%26+Trustworthy+AI" alt="Research interests"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2196B5&center=true&vCenter=true&width=700&height=28&lines=Machine+Learning+%26+Deep+Learning;Applied+Mathematics+%26+Data+Science;Biomedical+AI+%26+Computational+Biology;Explainable+%26+Trustworthy+AI" alt="Research interests"/>
+  <br>
+  <strong>École Polytechnique · École des Ponts</strong>
 </p>
-
-<h3 align="center">École Polytechnique · École des Ponts</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/annis-boumahdi-21b763289/">LinkedIn</a> ·
