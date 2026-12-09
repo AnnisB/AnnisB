@@ -48,7 +48,7 @@ Currently seeking a **4-6 month research internship starting April/May 2027.**
 ## Selected Projects
 
 - **[AI Educational Chatbot](https://github.com/AnnisB/hackathon-ponts)** - PDF-based Q&A and summarization (Theodo Hackathon).
-- **Molecular Dynamics** - Particle simulation and stochastic numerical methods in Julia.
+- **[Molecular Dynamics](https://github.com/AnnisB/molecular-dynamics)** - Particle simulation and stochastic numerical methods in Julia.
 - **AUXY** - AI-powered pillbox, MathWorks collaboration, Regional Engineering Science Olympiad winner.
 
 ## Technical Stack
