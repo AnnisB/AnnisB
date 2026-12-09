@@ -24,13 +24,17 @@ Currently seeking a **4-6 month research internship starting April/May 2027.**
 
 **🧬 CRCT - IRIT - CHU Toulouse** | Cancer Genomics & Computational Pathology
 
-- Developed a calibrated CNS tumor classifier across **91 classes** using 2,801 DNA methylation profiles (~420,000 CpG sites/sample).
-- Achieved **97.07% accuracy in nested cross-validation** and **87.59% in external validation**, with reproducible UMAP landscapes and confidence-aware predictions.
+- Developed a calibrated CNS tumor classifier covering **91 classes and 14 families** using high-dimensional DNA methylation profiles.
+- Achieved **97.07% accuracy in nested cross-validation** and **87.59% in external validation** (95.47% at family level), with reproducible UMAP landscapes and uncertainty estimation.
+
+[Research Repository](https://github.com/AnnisB/cns-methylation-classifier)
 
 **🩺 Amplifon - CHU Toulouse - IRIT** | Clinical Machine Learning
 
-- Investigated hearing loss and speech-in-noise perception in **135,638 hearing-aid users** using CatBoost and SHAP.
-- Established age- and hearing-loss-adjusted reference ranges to characterize patient heterogeneity.
+- Investigated speech-in-noise perception in **135,638 hearing-aid users** using interpretable machine learning (CatBoost, SHAP).
+- Developed age- and hearing-loss-adjusted reference ranges, audiogram profiling and methods for identifying auditory discordance.
+
+[Research Repository](https://github.com/AnnisB/speech-in-noise-prediction)
 
 ## Publications & Manuscripts
 
