@@ -47,6 +47,7 @@ Currently seeking a **4-6 month research internship starting April/May 2027.**
 
 ## Projects
 
+- **[Multimodal Glioma Subtyping](https://github.com/AnnisB/glioma-multimodal-mil)** - WHO molecular subtyping on TCGA-GBM/LGG using UNI2-h embeddings (Gated ABMIL), clinical variables and RNA-seq under hospital-level splits, temperature scaling and split conformal prediction.
 - **[AI Educational Chatbot](https://github.com/AnnisB/hackathon-ponts)** - PDF-based Q&A and summarization (Theodo Hackathon).
 - **[Molecular Dynamics](https://github.com/AnnisB/molecular-dynamics)** - Particle simulation and stochastic numerical methods in Julia.
 - **AUXY** - AI-powered pillbox, MathWorks collaboration, Regional Engineering Science Olympiad winner.
