@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/annis-boumahdi-21b763289/">LinkedIn</a> |
-  <a href="./assets/CV_BOUMAHDI.pdf">CV</a> |
+  <a href="./assets/Annis_Boumahdi_CV.pdf">CV</a> |
   <a href="mailto:annis.boumahdi@polytechnique.edu">Email</a>
 </p>
 
